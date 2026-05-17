@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/app_bg">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#B3000000" />
+
+    <LinearLayout
+        android:id="@+id/branding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="90dp">
+
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/ffpanel" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PIXELBOT FF"
+            android:textColor="#00BFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerInParent="true"
+        android:paddingHorizontal="45dp">
+
+        <RadioGroup
+            android:id="@+id/game_selector_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="30dp">
+
+            <RadioButton
+                android:id="@+id/radio_ff_normal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Free Fire"
+                android:textColor="#FFFFFF"
+                android:buttonTint="#00BFFF"
+                android:paddingEnd="15dp"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/radio_ff_max"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Free Fire MAX"
+                android:textColor="#FFFFFF"
+                android:buttonTint="#FF4500" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/start_bot_btn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="START INJECTOR"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#00BFFF" />
+    </LinearLayout>
+</RelativeLayout>

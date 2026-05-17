@@ -1,0 +1,51 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="600px"
+    android:layout_height="751px">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/ffpanel"
+        android:scaleType="fitXY" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingEnd="40px">
+
+        <CheckBox
+            android:id="@+id/aimlock_tick"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="485px"
+            android:buttonTint="#00BFFF" />
+
+        <CheckBox
+            android:id="@+id/headshot_tick"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="555px"
+            android:buttonTint="#00BFFF" />
+
+        <CheckBox
+            android:id="@+id/esp_tick"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="625px"
+            android:buttonTint="#00BFFF" />
+
+        <SeekBar
+            android:id="@+id/fov_slider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="695px"
+            android:layout_marginStart="50px"
+            android:layout_marginEnd="50px"
+            android:max="500"
+            android:progress="150"
+            android:progressDrawable="@android:color/transparent" />
+    </RelativeLayout>
+</FrameLayout>
